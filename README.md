@@ -1,5 +1,7 @@
 # mcp-server-ava
 
+[![DoubleCore/mcp-server-ava MCP server](https://glama.ai/mcp/servers/DoubleCore/mcp-server-ava/badges/score.svg)](https://glama.ai/mcp/servers/DoubleCore/mcp-server-ava)
+
 [Model Context Protocol](https://modelcontextprotocol.io) server for [AVA](https://github.com/antvis/AVA). Load a dataset, inspect it, run SQL, ask questions in natural language, and get charts — from Claude Desktop, Cursor, ChatGPT, or any other MCP client.
 
 AVA does the data access, SQL execution, and chart specs; your MCP client's own agent does the reasoning. No AVA CLI or extra API key is needed for deterministic work.
